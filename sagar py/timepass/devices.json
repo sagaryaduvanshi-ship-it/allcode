@@ -1,0 +1,8 @@
+[
+  {
+    "type": "Light",
+    "name": "fan",
+    "is_on": false,
+    "brightness": 47
+  }
+]
